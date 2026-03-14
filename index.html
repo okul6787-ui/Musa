@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hz. Musa (a.s.) — Peygamberler Sultanı</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --gold: #C9952A;
+      --gold-light: #E8B84B;
+      --gold-dim: #8B6914;
+      --cream: #FAF3E0;
+      --dark: #0D0A05;
+      --brown: #2A1A08;
+      --sand: #D4A96A;
+      --deep: #1A1005;
+      --text: #3A2A10;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--dark);
+      color: var(--cream);
+      font-family: 'Cormorant Garamond', serif;
+      overflow-x: hidden;
+    }
+
+    /* ──── NOISE TEXTURE OVERLAY ──── */
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 999; opacity: 0.35;
+    }
+
+    /* ──── HERO ──── */
+    #hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      position: relative;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 100%, #3D2000 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 50% 0%, #1A0D00 0%, transparent 80%),
+        linear-gradient(180deg, #070401 0%, #130900 40%, #1E0E00 100%);
+      padding: 60px 20px;
+      overflow: hidden;
+    }
+
+    .desert-stars {
+      position: absolute; inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 10% 15%, rgba(201,149,42,0.6) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 8%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 40% 20%, rgba(201,149,42,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 5%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 75% 18%, rgba(201,149,42,0.7) 0%, transparent 100%),
+        radial-gradient(1px 1px at 88% 12%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 15% 35%, rgba(201,149,42,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 50% 30%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 80% 40%, rgba(201,149,42,0.5) 0%, transparent 100%),
+        radial-gradient(2px 2px at 5% 50%, rgba(201,149,42,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 35% 55%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 65% 45%, rgba(201,149,42,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 55%, rgba(255,255,255,0.3) 0%, transparent 100%);
+    }
+
+    .burning-bush-glow {
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 600px; height: 400px;
+      background: radial-gradient(ellipse at 50% 100%, rgba(201,149,42,0.25) 0%, rgba(180,80,0,0.1) 40%, transparent 70%);
+      animation: flicker 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes flicker {
+      0% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+      100% { opacity: 1; transform: translateX(-50%) scale(1.05); }
+    }
+
+    .arabic-ornament {
+      font-family: 'Amiri', serif;
+      font-size: clamp(28px, 5vw, 48px);
+      color: var(--gold);
+      letter-spacing: 0.2em;
+      margin-bottom: 20px;
+      opacity: 0.9;
+      animation: fadeDown 1.2s ease both;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(38px, 8vw, 96px);
+      font-weight: 900;
+      line-height: 1.0;
+      color: transparent;
+      background: linear-gradient(135deg, #C9952A 0%, #E8C96A 35%, #C9952A 60%, #8B6914 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      text-shadow: none;
+      filter: drop-shadow(0 0 30px rgba(201,149,42,0.4));
+      animation: fadeDown 1.4s ease both 0.2s;
+    }
+
+    .hero-subtitle {
+      font-family: 'Amiri', serif;
+      font-size: clamp(18px, 3vw, 28px);
+      color: var(--sand);
+      font-style: italic;
+      margin-top: 16px;
+      letter-spacing: 0.08em;
+      animation: fadeDown 1.4s ease both 0.4s;
+    }
+
+    .divider-ornament {
+      color: var(--gold);
+      font-size: 24px;
+      margin: 30px 0;
+      letter-spacing: 12px;
+      animation: fadeDown 1.4s ease both 0.6s;
+    }
+
+    .hero-intro {
+      max-width: 680px;
+      font-size: clamp(16px, 2vw, 20px);
+      line-height: 1.9;
+      color: rgba(250,243,224,0.82);
+      font-weight: 300;
+      animation: fadeDown 1.4s ease both 0.8s;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center;
+      gap: 8px;
+      color: var(--gold-dim);
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      animation: bounce 2s ease infinite;
+    }
+    .scroll-hint span { font-family: 'Cormorant Garamond', serif; }
+    .scroll-arrow { font-size: 20px; }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ──── NAV ──── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10,6,1,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201,149,42,0.2);
+      padding: 0 20px;
+    }
+
+    .nav-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: center;
+      gap: clamp(14px, 3vw, 40px);
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: rgba(250,243,224,0.65);
+      text-decoration: none;
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(9px, 1.1vw, 13px);
+      letter-spacing: 0.1em;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold-light);
+      text-shadow: 0 0 12px rgba(232,184,75,0.5);
+    }
+
+    /* ──── SECTIONS ──── */
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 30px;
+    }
+
+    .section-label {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: var(--gold-dim);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(24px, 4vw, 46px);
+      color: var(--gold-light);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-title span {
+      color: var(--cream);
+    }
+
+    .gold-line {
+      width: 80px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin-bottom: 40px;
+    }
+
+    .body-text {
+      font-size: clamp(16px, 1.8vw, 19px);
+      line-height: 2.0;
+      color: rgba(250,243,224,0.78);
+      font-weight: 300;
+    }
+
+    .body-text + .body-text { margin-top: 20px; }
+
+    /* ──── SECTION DIVIDER ──── */
+    .full-divider {
+      border: none;
+      border-top: 1px solid rgba(201,149,42,0.15);
+      margin: 0;
+    }
+
+    /* ──── BIRTH SECTION ──── */
+    #dogum {
+      background:
+        radial-gradient(ellipse 70% 50% at 100% 50%, rgba(42,26,8,0.6) 0%, transparent 70%),
+        var(--dark);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    @media (max-width: 700px) {
+      .two-col { grid-template-columns: 1fr; gap: 30px; }
+    }
+
+    /* ──── QUOTE BLOCK ──── */
+    .quran-quote {
+      border-left: 3px solid var(--gold);
+      padding: 24px 30px;
+      margin: 30px 0;
+      background: rgba(201,149,42,0.06);
+      border-radius: 0 8px 8px 0;
+      position: relative;
+    }
+
+    .quran-quote::before {
+      content: '❝';
+      position: absolute;
+      top: -10px; left: 20px;
+      font-size: 40px;
+      color: var(--gold);
+      opacity: 0.4;
+      line-height: 1;
+    }
+
+    .quran-text {
+      font-family: 'Amiri', serif;
+      font-size: clamp(17px, 2vw, 22px);
+      color: var(--sand);
+      font-style: italic;
+      line-height: 1.9;
+    }
+
+    .quran-ref {
+      font-size: 13px;
+      color: var(--gold-dim);
+      margin-top: 10px;
+      letter-spacing: 1px;
+    }
+
+    /* ──── TIMELINE ──── */
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 12px; top: 0; bottom: 0;
+      width: 1px;
+      background: linear-gradient(180deg, var(--gold) 0%, rgba(201,149,42,0.1) 100%);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 44px;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -34px; top: 6px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(201,149,42,0.6);
+    }
+
+    .timeline-label {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 11px;
+      color: var(--gold-dim);
+      letter-spacing: 3px;
+      margin-bottom: 6px;
+    }
+
+    .timeline-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(15px, 2vw, 20px);
+      color: var(--gold-light);
+      margin-bottom: 10px;
+    }
+
+    /* ──── MIRACLES GRID ──── */
+    .miracles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .miracle-card {
+      background: linear-gradient(135deg, rgba(42,26,8,0.8) 0%, rgba(20,13,4,0.9) 100%);
+      border: 1px solid rgba(201,149,42,0.2);
+      border-radius: 8px;
+      padding: 30px 26px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .miracle-card:hover {
+      border-color: rgba(201,149,42,0.5);
+      transform: translateY(-4px);
+    }
+
+    .miracle-card::after {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 60px; height: 60px;
+      background: radial-gradient(circle at top right, rgba(201,149,42,0.12), transparent 70%);
+    }
+
+    .miracle-icon {
+      font-size: 36px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .miracle-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(14px, 1.5vw, 17px);
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .miracle-text {
+      font-size: 15px;
+      line-height: 1.8;
+      color: rgba(250,243,224,0.72);
+      font-weight: 300;
+    }
+
+    /* ──── PHARAOH SECTION ──── */
+    #firavun {
+      background:
+        radial-gradient(ellipse 80% 60% at 30% 50%, rgba(60,10,10,0.3) 0%, transparent 70%),
+        var(--dark);
+    }
+
+    /* ──── RED SEA ──── */
+    .sea-visual {
+      background: linear-gradient(180deg, #001830 0%, #003060 50%, #001830 100%);
+      border-radius: 12px;
+      padding: 40px;
+      text-align: center;
+      margin: 40px 0;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(201,149,42,0.15);
+    }
+
+    .sea-visual::before, .sea-visual::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 35%;
+      background: linear-gradient(180deg, #001A2A 0%, #003058 50%, #001A2A 100%);
+    }
+    .sea-visual::before { left: 0; }
+    .sea-visual::after { right: 0; }
+
+    .sea-path {
+      position: relative; z-index: 2;
+      display: inline-block;
+      width: 30%;
+      min-height: 120px;
+      background: linear-gradient(180deg, #2A1505 0%, #3A1D08 100%);
+      border-top: 3px solid rgba(201,149,42,0.4);
+      border-bottom: 3px solid rgba(201,149,42,0.4);
+    }
+
+    .sea-caption {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 13px;
+      color: var(--gold-dim);
+      letter-spacing: 3px;
+      margin-top: 16px;
+      position: relative; z-index: 2;
+    }
+
+    /* ──── LOVED ONES ──── */
+    .people-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .person-card {
+      background: rgba(42,26,8,0.5);
+      border: 1px solid rgba(201,149,42,0.18);
+      border-radius: 8px;
+      padding: 28px 22px;
+      text-align: center;
+      transition: background 0.3s;
+    }
+
+    .person-card:hover { background: rgba(42,26,8,0.8); }
+
+    .person-icon {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px;
+      margin: 0 auto 16px;
+    }
+
+    .person-name {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(14px, 1.5vw, 17px);
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .person-role {
+      font-size: 12px;
+      color: var(--gold-dim);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .person-desc {
+      font-size: 14px;
+      line-height: 1.7;
+      color: rgba(250,243,224,0.65);
+    }
+
+    /* ──── SINAI ──── */
+    .sinai-bg {
+      background:
+        radial-gradient(ellipse 60% 80% at 50% 100%, rgba(60,40,0,0.4) 0%, transparent 70%),
+        var(--dark);
+    }
+
+    /* ──── ATTRIBUTES ──── */
+    .attributes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .attr-tag {
+      border: 1px solid rgba(201,149,42,0.35);
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 14px;
+      color: var(--sand);
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: 0.5px;
+      background: rgba(201,149,42,0.05);
+    }
+
+    /* ──── FOOTER ──── */
+    footer {
+      background: #050300;
+      border-top: 1px solid rgba(201,149,42,0.15);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .footer-ornament {
+      font-family: 'Amiri', serif;
+      font-size: 32px;
+      color: var(--gold-dim);
+      margin-bottom: 16px;
+    }
+
+    .footer-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      color: rgba(250,243,224,0.35);
+      letter-spacing: 2px;
+    }
+
+    /* ──── HIGHLIGHT TEXT ──── */
+    .gold-text { color: var(--gold-light); }
+    .italic { font-style: italic; }
+
+    /* ──── RESPONSIVE ──── */
+    @media (max-width: 600px) {
+      section { padding: 50px 20px; }
+      .sea-path { width: 40%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="desert-stars"></div>
+  <div class="burning-bush-glow"></div>
+  <div class="arabic-ornament">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+  <h1 class="hero-title">Hz. Musa</h1>
+  <p class="hero-subtitle">Aleyhisselam — Allah'ın Konuştuğu Peygamber</p>
+  <div class="divider-ornament">✦ ✦ ✦</div>
+  <p class="hero-intro">
+    Tarihte Allah ile doğrudan konuşma şerefine erişen, Firavun'un sarayında yetişip kendi halkını esaretten kurtaran, 
+    Tur Dağı'nda vahiy alan, on mucize ile desteklenen ve kırk yıl boyunca İsrailoğullarına rehberlik eden büyük peygamberin destansı hayatı…
+  </p>
+  <div class="scroll-hint">
+    <span>Aşağı Kaydır</span>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#dogum">Doğum</a>
+    <a href="#saray">Firavun Sarayı</a>
+    <a href="#medyen">Medyen</a>
+    <a href="#tur">Tur Dağı</a>
+    <a href="#mucizeler">Mucizeler</a>
+    <a href="#deniz">Kızıldeniz</a>
+    <a href="#sevdikler">Sevdikleri</a>
+    <a href="#sinai">Sina Çölü</a>
+    <a href="#miras">Mirası</a>
+  </div>
+</nav>
+
+<!-- DOĞUM -->
+<section id="dogum">
+  <div class="section-label">Bölüm I</div>
+  <h2 class="section-title">Bir Annenin <span>Cesareti</span></h2>
+  <div class="gold-line"></div>
+  <div class="two-col">
+    <div>
+      <p class="body-text">
+        Yaklaşık M.Ö. 1300'lü yıllarda, Mısır'da İsrailoğulları Firavun'un amansız köleliği altında inlemekteydi. 
+        Firavun, İsrailoglularının nüfusundan korkarak tüm erkek bebeklerin öldürülmesi emrini verdi. 
+        İşte tam bu karanlık günlerde, Yükberd ailesinden <span class="gold-text">Yukabid</span>, 
+        göz bebeği oğlunu dünyaya getirdi.
+      </p>
+      <p class="body-text" style="margin-top:20px">
+        Allah, Yukabid'e ilham verdi: Bebeğini bir sandığa koyup Nil'e bıraksın. 
+        İman ve sevginin birleştiği o sonsuz an, annenin elleri titreye titreye küçük sandığı suya bıraktığı andı. 
+        Sandık dalgalarla sürüklenip <span class="gold-text">Firavun'un sarayına</span> kadar ulaştı.
+      </p>
+      <div class="quran-quote" style="margin-top:28px">
+        <p class="quran-text">
+          "Musa'nın annesine: 'Onu emzir, başına bir şey gelmesinden korkunca onu denize bırak; 
+          korku ve hüzne kapılma. Çünkü biz onu sana geri döndüreceğiz ve onu peygamberlerden biri yapacağız' diye vahyettik."
+        </p>
+        <p class="quran-ref">— Kasas Suresi, 7. Ayet</p>
+      </div>
+    </div>
+    <div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-label">Doğum</div>
+          <div class="timeline-title">Nil Kıyısında Bir Mucize</div>
+          <p class="body-text" style="font-size:15px">Yukabid, oğlunu üç ay gizlice sakladı. Artık daha fazla gizleyemeyeceğini anlayınca onu Nil'e bıraktı.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">İlahi Koruma</div>
+          <div class="timeline-title">Sarayın Kapısına Ulaşmak</div>
+          <p class="body-text" style="font-size:15px">Sandık, Firavun'un eşi Asiye'nin bahçe iskeleti yakınına yanaştı. Asiye sandığı açtı ve içindeki bebeğe derhal âşık oldu.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">Kardeş Sevgisi</div>
+          <div timeline-title>Meryem'in Planı</div>
+          <div class="timeline-title">Meryem'in Zekâsı</div>
+          <p class="body-text" style="font-size:15px">Ablası Meryem, sandığı gizlice takip etti. Bebek sütannesi kabul etmeyince Meryem, "Size bir süt annesi göstereyim mi?" diyerek annesini saraya tanıttırdı.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-label">Yeniden Kavuşma</div>
+          <div class="timeline-title">Ana Kucağına Dönüş</div>
+          <p class="body-text" style="font-size:15px">Allah, vaadini tuttu: Hz. Musa, sarayda Firavun'un oğlu olarak büyütülürken annesi Yukabid onun gerçek sütannesi oldu.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- SARAY -->
+<section id="saray">
+  <div class="section-label">Bölüm II</div>
+  <h2 class="section-title">Firavun'un <span>Sarayında</span> Büyümek</h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Hz. Musa, Mısır'ın en güçlü sarayında, en büyük zalimin evinde büyüdü. Firavun'un eşi <span class="gold-text">Asiye</span>, onu öz oğlu gibi sevdi ve Mısır'ın en iyi eğitimini aldırdı. 
+    Musa, okuma yazma, hitabet, savaş sanatları ve Mısır ilimlerini öğrendi.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Ancak kalbinde her zaman köle olarak çalışan İsrailioğullarına karşı derin bir merhamet ve empati vardı. 
+    Bir gün şehirde bir Mısırlı'nın İsrailli bir adamı dövdüğünü gördü. İçgüdüsel bir hareketle araya girdi, 
+    yumruğu Mısırlı'ya değdi ve adam öldü. Bu kaza, Hz. Musa'nın hayatını kökten değiştirecek olan 
+    <span class="gold-text">sürgün yolculuğunun</span> başlangıcıydı.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Musa dedi ki: 'Rabbim! Ben nefisme zulüm ettim. Beni bağışla.' Allah da onu bağışladı. 
+      Çünkü O, çok bağışlayan, çok merhamet edendir."
+    </p>
+    <p class="quran-ref">— Kasas Suresi, 16. Ayet</p>
+  </div>
+  <p class="body-text">
+    Olayın Firavun'un sarayına ulaşacağını anlayan Hz. Musa, Mısır'ı terk etmek zorunda kaldı. 
+    Elinde neredeyse hiçbir şey olmadan Medyen'e doğru uzun ve yorucu bir yolculuğa çıktı.
+  </p>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- MEDYEN -->
+<section id="medyen">
+  <div class="section-label">Bölüm III</div>
+  <h2 class="section-title">Medyen'de <span>Yeni Bir Hayat</span></h2>
+  <div class="gold-line"></div>
+  <div class="two-col">
+    <div>
+      <p class="body-text">
+        Yorgun, aç ve yalnız hâlde Medyen'e ulaşan Hz. Musa, bir kuyunun başında iki genç kızın hayvanlarını 
+        sulamaya çalıştığını gördü. Kalabalıktan çekinen kızlar beklerken Musa onlara yardım etti. 
+        Bu iki kız, bilge çoban <span class="gold-text">Şuayb peygamberin</span> kızlarıydı.
+      </p>
+      <p class="body-text" style="margin-top:20px">
+        Şuayb, Hz. Musa'yı evine davet etti. Musa'nın yiğitliğini ve güvenilirliğini gören Şuayb, 
+        kızı <span class="gold-text">Safura (Zippora)</span> ile evlendirdi. Bunun karşılığında 
+        Musa, sekiz ya da on yıl Şuayb'ın yanında çobanlık yaptı.
+      </p>
+      <p class="body-text" style="margin-top:20px">
+        Medyen yılları, Hz. Musa'yı pişirdi, olgunlaştırdı. Firavun sarayının debdebeli hayatından 
+        çıkıp doğanın kucağında, sade ve mütevazı bir yaşam sürdü. 
+        Koyunlarla geçen o on yıl, aslında onu <span class="gold-text">çok daha büyük bir göreve</span> hazırlıyordu.
+      </p>
+    </div>
+    <div>
+      <div class="quran-quote">
+        <p class="quran-text">
+          "Kızlardan biri utana utana yürüyerek Musa'ya geldi: 
+          'Babam, bizim için hayvanları sulamanın ücretini ödemek üzere seni çağırıyor' dedi."
+        </p>
+        <p class="quran-ref">— Kasas Suresi, 25. Ayet</p>
+      </div>
+      <div style="margin-top:28px">
+        <div class="section-label" style="margin-bottom:14px">Medyen'den Öğrendikleri</div>
+        <div class="attributes">
+          <span class="attr-tag">Sabır ve Tevazu</span>
+          <span class="attr-tag">Aile Sorumluluğu</span>
+          <span class="attr-tag">Çobanlık Hikmeti</span>
+          <span class="attr-tag">Doğayla Bütünleşmek</span>
+          <span class="attr-tag">Sade Yaşam</span>
+          <span class="attr-tag">Liderlik Olgunluğu</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- TUR DAĞI -->
+<section id="tur" class="sinai-bg">
+  <div class="section-label">Bölüm IV</div>
+  <h2 class="section-title">Tur Dağı'nda <span>İlahi Ses</span></h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Bir gece Hz. Musa, ailesini alıp Mısır'a doğru yola çıktı. Yolda çölde soğuktan donmak üzereyken 
+    Sina Yarımadası'ndaki <span class="gold-text">Tur Dağı</span>'nın yamacında bir ışık parıltısı gördü. 
+    "Ailenizi burada bekletin, ateşe gidip size kor getireyim" dedi.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Ağaca yaklaştığında <span class="gold-text">mübarek vadide</span> Allah'ın sesi duyuldu. 
+    O anda tarihte sadece bir insana nasip olan şeref gerçekleşti: Allah, Hz. Musa ile doğrudan konuştu. 
+    Bu yüzden Hz. Musa, İslam'da <span class="gold-text italic">"Kelimullah"</span> — Allah'ın konuştuğu kişi — unvanıyla anılır.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Musa ateşin yanına gelince, o mübarek yerdeki vadinin sağ kıyısından, ağaç tarafından kendisine şöyle seslenildi: 
+      'Ey Musa! Şüphesiz ben, âlemlerin Rabbi olan Allah'ım.'"
+    </p>
+    <p class="quran-ref">— Kasas Suresi, 30. Ayet</p>
+  </div>
+  <p class="body-text">
+    Allah, Hz. Musa'ya iki büyük mucize verdi: Elindeki asası büyük bir yılana dönüştü, 
+    eli koynuna sokulunca bembeyaz ve ışıldayan bir hâl aldı. 
+    Ardından Allah, Hz. Musa'ya en büyük görevi verdi: 
+    <span class="gold-text">Firavun'a git ve İsrailoğullarını serbest bırakmasını iste.</span>
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Hz. Musa, dili tutukluğu gerekçesiyle ağabeyi <span class="gold-text">Harun'un</span> yanında olmasını istedi. 
+    Allah bu duayı kabul etti ve Harun da peygamber olarak görevlendirildi.
+  </p>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- MUCİZELER -->
+<section id="mucizeler">
+  <div class="section-label">Bölüm V</div>
+  <h2 class="section-title">On <span>Mucize</span> — İlahi Deliller</h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Firavun, Hz. Musa ve Harun'u saçma buldu. Allah, bu inatçı zalimi ve halkını ikna etmek için 
+    ardı ardına on büyük mucize gönderdi. Her mucize, doğanın olağan akışını aşan bir ilahi mesajdı.
+  </p>
+  <div class="miracles-grid">
+    <div class="miracle-card">
+      <span class="miracle-icon">🐍</span>
+      <div class="miracle-title">Asa'nın Yılana Dönüşmesi</div>
+      <p class="miracle-text">Hz. Musa asasını yere bıraktığında kocaman bir yılan oldu. 
+      Firavun'un büyücüleri de yılan yaptı ama Musa'nın asası hepsini yuttu. 
+      Büyücüler şok olup iman etti.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">✋</span>
+      <div class="miracle-title">Parlayan El Mucizesi</div>
+      <p class="miracle-text">Hz. Musa elini koynuna sokup çıkardığında el, 
+      güneş gibi bembeyaz ve nurlu parlıyordu. 
+      Hiçbir hastalık ya da kusur yoktu, saf bir ilahi nur.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🩸</span>
+      <div class="miracle-title">Nil'in Kana Dönmesi</div>
+      <p class="miracle-text">Mısır'ın can damarı Nil nehri kıpkırmızı kana döndü. 
+      Sular içilemez hale geldi. Mısırlılar susuzluktan kıvranırken 
+      İsrailoğullarının kaplarında tertemiz su vardı.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🐸</span>
+      <div class="miracle-title">Kurbağa Belası</div>
+      <p class="miracle-text">Milyonlarca kurbağa evlere, yataklara, mutfaklara, yemeklere doldu. 
+      Firavun bu beladan kurtulmak için Musa'ya yalvardı, ama bela geçince 
+      sözünden döndü.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🦟</span>
+      <div class="miracle-title">Bit ve Sinek Afeti</div>
+      <p class="miracle-text">Mısır toprakları bit ve ısırıcı sineklerle kaplandı. 
+      İnsanlar ve hayvanlar azap içinde kaldı. 
+      Büyücüler bile "Bu Allah'ın işi!" demek zorunda kaldı.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🐂</span>
+      <div class="miracle-title">Hayvan Vebası</div>
+      <p class="miracle-text">Mısır'ın at, eşek, deve, sığır ve koyunlarına ölümcül 
+      bir veba isabet etti. Oysa İsrailoğullarının hiçbir hayvanına bir şey olmadı.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🌫️</span>
+      <div class="miracle-title">Ülser ve Çıban Belası</div>
+      <p class="miracle-text">Musa'nın fırın külü havaya savurmasıyla bütün Mısır halkının 
+      vücuduna ağrılı çıbanlar çıktı. Büyücüler bile Firavun'un önüne çıkamayacak hale geldi.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">⚡</span>
+      <div class="miracle-title">Dolu ve Ateş Fırtınası</div>
+      <p class="miracle-text">Tarihte görülmemiş korkunç dolu ve şimşek fırtınaları Mısır'ı harap etti. 
+      Ekili tarlalar, ağaçlar yerle bir oldu. İsrailoğullarının bulunduğu Goşen bölgesinde 
+      tek bir dolu tanesi düşmedi.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🦗</span>
+      <div class="miracle-title">Çekirge Sürüleri</div>
+      <p class="miracle-text">Gökyüzünü karartan çekirge sürüleri Mısır'a indi. 
+      Dolunun artakalanları, ekili ne varsa yedi bitirdi. 
+      Firavun yine tövbe etti, bela geçince yine döndü.</p>
+    </div>
+    <div class="miracle-card">
+      <span class="miracle-icon">🌑</span>
+      <div class="miracle-title">Üç Günlük Karanlık</div>
+      <p class="miracle-text">Mısır üç gün boyunca zifiri karanlığa büründü. 
+      İnsanlar birbirini göremedi, yerinden kımıldayamadı. 
+      İsrailoğullarının evlerinde ise ışık eksik olmadı.</p>
+    </div>
+  </div>
+  <div class="quran-quote" style="margin-top: 40px">
+    <p class="quran-text">
+      "Andolsun biz Firavun hanedanına; tufan, çekirge, bit, kurbağa ve kan gibi 
+      birbirinden apaçık mucizeler verdik. Yine de büyüklük tasladılar ve suçlu bir kavim oldular."
+    </p>
+    <p class="quran-ref">— A'raf Suresi, 133. Ayet</p>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- KIZILDENIZ -->
+<section id="deniz">
+  <div class="section-label">Bölüm VI</div>
+  <h2 class="section-title">Kızıldeniz'in <span>İkiye Ayrılması</span></h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Son bela olan tüm ilk doğanların ölümünden sonra Firavun, İsrailoğullarını serbest bıraktı. 
+    Hz. Musa, yaklaşık <span class="gold-text">600.000 kişilik</span> İsrail topluluğunu alıp Mısır'dan çıktı. 
+    Ancak Firavun kısa sürede pişman oldu ve ordusuyla birlikte onları kovaladı.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Denizin önünde sıkışıp kalan halk paniğe kapıldı. "Firavun yetişiyor!" diye bağırdılar. 
+    Hz. Musa ise sakin ve kararlıydı. 
+    <span class="gold-text italic">"Hayır! Rabbim benimle beraberdir, bana yol gösterecektir."</span>
+  </p>
+  <div class="sea-visual">
+    <div class="sea-path"></div>
+    <p class="sea-caption">Kızıldeniz'in İkiye Ayrıldığı Yol</p>
+  </div>
+  <p class="body-text">
+    Allah, Hz. Musa'ya asasını denize vurmasını emretti. O anda <span class="gold-text">deniz ikiye yarıldı</span>. 
+    Her iki tarafta dev su duvarları yükseldi ve ortada kuru bir yol belirdi. 
+    İsrailoğulları bu yoldan güvenle geçti.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Firavun ve ordusu da aynı yoldan girdi. Tam ortalarına gelince sular kapandı. 
+    Firavun son nefesinde "İsrailoğullarının inandığı Allah'a inandım!" dedi. 
+    Ama artık çok geçti. Allah, Firavun'un cesedini <span class="gold-text">sonraki nesillere ibret</span> olarak korudu.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Bugün seni bedeninle kurtaracağız ki, senden sonrakilere bir ibret olasın. 
+      Şüphesiz insanların birçoğu bizim ayetlerimizden gerçekten habersizdirler."
+    </p>
+    <p class="quran-ref">— Yunus Suresi, 92. Ayet</p>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- SEVDİKLERİ -->
+<section id="sevdikler">
+  <div class="section-label">Bölüm VII</div>
+  <h2 class="section-title">Hz. Musa'nın <span>Sevdikleri</span></h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Büyük bir peygamber olan Hz. Musa'nın hayatında, onun yolculuğunu şekillendiren 
+    eşsiz insanlar vardı. Her biri ayrı bir fedakârlık ve sevginin sembolüdür.
+  </p>
+  <div class="people-grid">
+    <div class="person-card">
+      <div class="person-icon">👩</div>
+      <div class="person-name">Yukabid</div>
+      <div class="person-role">Annesi</div>
+      <p class="person-desc">Oğlunu Nil'e bırakacak kadar Allah'a güvenen, tarihin en cesur analarından. 
+      Allah'ın vaadi ile yeniden kavuştu ve sarayda oğlunu emzirdi.</p>
+    </div>
+    <div class="person-card">
+      <div class="person-icon">👑</div>
+      <div class="person-name">Asiye (Binti Müzahim)</div>
+      <div class="person-role">Firavun'un Eşi — Manevi Annesi</div>
+      <p class="person-desc">Firavun'un eşi olmasına rağmen Hz. Musa'yı koruyan ve ona annelik eden 
+      bu mübarek kadın, imanı uğruna büyük bedeller ödedi. Cennette Meryem ile birlikte anılır.</p>
+    </div>
+    <div class="person-card">
+      <div class="person-icon">👧</div>
+      <div class="person-name">Meryem</div>
+      <div class="person-role">Ablası</div>
+      <p class="person-desc">Küçük kardeşini gizlice takip eden, zekâsıyla annesini saraya tanıştıran 
+      cesur abla. Onun sayesinde anne-oğul yeniden kavuştu.</p>
+    </div>
+    <div class="person-card">
+      <div class="person-icon">🧔</div>
+      <div class="person-name">Hz. Harun</div>
+      <div class="person-role">Ağabeyi ve Yardımcı Peygamber</div>
+      <p class="person-desc">Hz. Musa'nın yanından hiç ayrılmayan ağabeyi ve ortağı. 
+      Güzel konuşmasıyla Musa'nın sözcüsü oldu. İkisi birlikte Firavun'a gitti.</p>
+    </div>
+    <div class="person-card">
+      <div class="person-icon">💍</div>
+      <div class="person-name">Safura (Zippora)</div>
+      <div class="person-role">Eşi</div>
+      <p class="person-role">Şuayb peygamberin kızı</div>
+      <p class="person-desc">Medyen'de Hz. Musa'ya kuy başında yardım eden, sonra onunla hayat kuran 
+      sevecen ve güvenilir eş. Uzun sürgün yıllarında yanı başındaydı.</p>
+    </div>
+    <div class="person-card">
+      <div class="person-icon">🌿</div>
+      <div class="person-name">Hz. Şuayb</div>
+      <div class="person-role">Kayınpederi ve Rehberi</div>
+      <p class="person-desc">Medyen'de Hz. Musa'ya kucak açan, on yıl yanında çalıştıran, 
+      kızını veren bilge peygamber. Musa'nın olgunlaşmasında büyük payı vardır.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- SİNA ÇÖLÜ -->
+<section id="sinai" class="sinai-bg">
+  <div class="section-label">Bölüm VIII</div>
+  <h2 class="section-title">Kırk Yıl <span>Çölde</span> — Tevrat ve Sınavlar</h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Mısır'dan çıktıktan sonra İsrailoğulları, Kenan Diyarı'na (Vaat Edilmiş Topraklar) gitmek yerine 
+    korkudan geri döndüler. Bunun üzerine Allah, onlara kırk yıl Sina çölünde dolaşma cezası verdi.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Bu zorlu yıllarda Allah, İsrailoğullarına her gün gökten <span class="gold-text">kudret helvası (men)</span> 
+    ve <span class="gold-text">bıldırcın (selva)</span> gönderdi. 
+    Hz. Musa'nın asasıyla vurduğu kayadan <span class="gold-text">on iki pınar</span> fışkırdı; 
+    her kabile kendi pınarından içti. Gündüzleri bulut gölgeledi, geceleri ateş sütunu yol gösterdi.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Hani Musa kavmi için su istedi. Biz de 'Asanla taşa vur' dedik. 
+      Taştan on iki pınar fışkırdı. Her topluluk kendi içeceği pınarı bildi."
+    </p>
+    <p class="quran-ref">— Bakara Suresi, 60. Ayet</p>
+  </div>
+  <p class="body-text">
+    Hz. Musa, Tur Dağı'nda kırk gece boyunca Allah ile konuştu. Bu süre sonunda 
+    <span class="gold-text">Tevrat'ı (Tora)</span> iki taş levha üzerinde aldı. 
+    Dönüşünde kavminin altın buzağıya taptığını görünce levhaları yere vurdu, şiddetle öfkelendi. 
+    Kardeşi Harun'u azarladı, ardından Allah'a tövbe edip kavmi için af diledi.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Musa kızdıkça öfkesi yatışınca levhaları aldı. 
+      Onlarda Rablerine saygı duyanlara hidayet ve rahmet vardı."
+    </p>
+    <p class="quran-ref">— A'raf Suresi, 154. Ayet</p>
+  </div>
+</section>
+
+<hr class="full-divider"/>
+
+<!-- MİRAS -->
+<section id="miras">
+  <div class="section-label">Bölüm IX</div>
+  <h2 class="section-title">Ölümsüz <span>Mirası</span></h2>
+  <div class="gold-line"></div>
+  <p class="body-text">
+    Hz. Musa, 120 yıllık hayatını Allah'ın emri uğrunda harcadı. 
+    Üç büyük semavi dinin — <span class="gold-text">İslam, Yahudilik ve Hristiyanlık</span> — 
+    hepsinde derin izler bırakan tek peygamberdir. 
+    Tevrat ile yazdığı ilahi hukuk, medeniyetin temel taşlarından biri oldu.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Kuran-ı Kerim'de adı en çok geçen peygamber Hz. Musa'dır: 
+    <span class="gold-text">136 ayette</span> isminden söz edilir. 
+    Bu, onun İslam inancındaki özel yerine ve örnek peygamber konumuna işaret eder.
+  </p>
+  <p class="body-text" style="margin-top:20px">
+    Hz. Musa, hayatının son demlerinde Tur Dağı yakınlarında vefat etti. 
+    Mezarının yeri kesin olarak bilinmez; rivayete göre Sina'da saklıdır. 
+    Ama mirası; adalet, özgürlük ve ilahi tevhid mesajı olarak ebediyen yaşamaktadır.
+  </p>
+  <div class="quran-quote">
+    <p class="quran-text">
+      "Ve Musa'ya hakkıyla kelam ettik. 
+      Şüphesiz o, Allah katında seçkin biriydi."
+    </p>
+    <p class="quran-ref">— Nisa Suresi, 164. Ayet</p>
+  </div>
+  <div class="attributes" style="margin-top: 30px">
+    <span class="attr-tag">Kelimullah — Allah'ın Konuştuğu</span>
+    <span class="attr-tag">Ulül Azm Peygamberlerden</span>
+    <span class="attr-tag">Tevrat'ın Sahibi</span>
+    <span class="attr-tag">İsrailoğullarının Kurtarıcısı</span>
+    <span class="attr-tag">Kuran'da En Çok Anılan Peygamber</span>
+    <span class="attr-tag">Özgürlük ve Adalet Sembolü</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-ornament">﷽</div>
+  <p class="footer-text">Hz. Musa Aleyhisselam'a salat ve selam olsun</p>
+  <p class="footer-text" style="margin-top: 10px; font-size: 13px; opacity: 0.5">
+    Bilgiler Kur'an-ı Kerim ve İslami kaynaklardan derlenmiştir
+  </p>
+</footer>
+
+</body>
+</html>
